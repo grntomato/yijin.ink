@@ -390,3 +390,7 @@ ruby rt i {
         overflow-y: auto;
     }
 }
+
+html {
+    scrollbar-gutter: stable;
+}
