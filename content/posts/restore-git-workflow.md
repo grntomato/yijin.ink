@@ -84,7 +84,7 @@ Git bash 自动进入 vim ，关于 vim 退出时的用法：
 
 `:q!` 不保存，强制退出
 
-`:w`  意为 `write`  保存
+`:w`  意为 write 保存
 
 `:wq` 保存并退出
 
@@ -99,7 +99,7 @@ Git bash 自动进入 vim ，关于 vim 退出时的用法：
 
 **新建一个 SSH 密钥对**：
 
-`ssh-keygen -t ed25519 -C "Yijin-Thinkpad-E14"`，生成 2 个文件，一个私钥文件 `id_ed25519`，一个公钥文件 `id_ed25519.pub`
+`ssh-keygen -t ed25519 -C "Yijin-Thinkpad-E14"`，生成 2 个文件，一个私钥文件 id_ed25519，一个公钥文件 id_ed25519.pub。
 
 `keygen` 为 Key Generator (密钥生成器) 的缩写。
 
@@ -111,7 +111,7 @@ Git bash 自动进入 vim ，关于 vim 退出时的用法：
 
 ### 3.2 Passphrase 与 SSH Agent
 
-接着会提示 `Enter file in which to save the key:` 如果不更改保存路径，可以再次按 `enter` ，会继续提示输入 `passphrase` ，这个密码短语类似私钥的第二道保险，在每次使用 私钥需要再次输入 `passphrase` 来解锁。而 **SSH Agent** 是一个**密钥管理进程**，可以在内存中暂存已经解锁的密钥，供 SSH 客户端反复使用。如此，也不用反复输入 `passphrase` 了。
+接着会提示 `Enter file in which to save the key:` 如果不更改保存路径，可以再次按 `enter` ，会继续提示输入 `passphrase` ，这个密码短语类似私钥的第二道保险，在每次使用 私钥需要再次输入 `passphrase` 来解锁。而 **SSH Agent** 是一个**密钥管理进程**，可以在内存中暂存已经解锁的密钥，供 SSH 客户端反复使用。如此，也不用反复输 passphrase 了。
 
 > 工作过程
 >
