@@ -17,7 +17,7 @@ body{
     /* background-color: 241 239 235; */
     display: flex;
     flex-direction: column;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 300;
     line-height: 1.8em;
 }
