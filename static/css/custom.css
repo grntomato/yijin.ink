@@ -1,7 +1,12 @@
 ::selection {
-    background-color: #cee5c2;
+    /* background-color: rgba(41, 134, 192, 0.7); */
     /* color:#a3d8ff; #daffa3;*/
-    color:#424847;
+    /* color:#424847; */
+    /* color:	lavenderblush ; */
+    color:#F9F8F0;
+    background-color:rgba(134, 143, 174,0.9) ;
+    /* background-color: rgba(98, 159, 222, 0.7); */
+    /* background-color: rgba(169,197,226)  */
 }
 
 * {
@@ -9,9 +14,10 @@
 }
 
 body{
+    /* background-color: 241 239 235; */
     display: flex;
     flex-direction: column;
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 300;
     line-height: 1.8em;
 }
@@ -39,7 +45,7 @@ main a {
     left: 0;
     text-decoration: none;
     border-bottom: 1px dashed currentColor;
-    color: darkblue;
+    color: inherit;
     overflow-wrap: anywhere;
 }
 
@@ -47,7 +53,11 @@ main a:hover {
     top: 1px;
     left: 1px;
     transform: none;
-    color:darkgoldenrod;
+    color: inherit;
+}
+
+main a:active {
+    color: inherit;
 }
 
 /* main a {
@@ -73,7 +83,7 @@ a {
 
 a:hover {
     transform: translate(1px,1px);
-    color:darkblue;
+    color:rgb(85,88,119,0.7);
 }
 
 /* main a:hover {
@@ -85,29 +95,13 @@ footer {
     font-size: 0.9em;
 }
 footer a {
-    border-bottom: none;
-    color:darkblue;
+    color: rgba(134, 143, 174, 0.7);
 }
 
 footer a:hover {
     transform: translate(1px,1px);
-    color:darkgoldenrod;
+    color: rgb(85,88,119) ;
 }
-
-/* main a::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    bottom: 3.5px;
-    width: 100%;
-    height: 1px;
-    border-bottom: 1px dashed #111;
-    transition: transform 0.1s ease;
-} */
-
-/* main a:hover {
-    transform: translate(1px,1px);
-} */
 
 /* 导航栏 */
 
@@ -207,6 +201,18 @@ h3{
     letter-spacing: 0.5px;
     color: #333;
     position: relative;
+    display: inline-block;
+    
+}
+
+.welcome-message::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0px;
+    width: inherit;
+    height: 2px;
+    background-color: #333;
 }
 
 /* 代码样式 */
@@ -217,7 +223,7 @@ code {
 }
 
 code {
-  background: #eee;
+  background: #eee ;
   border-radius: 50px; 
   padding: 0.2em 0.4em;
   color:#111;
