@@ -1,7 +1,7 @@
 +++
 date = '2026-11-21T19:57:37+08:00'
 draft = false
-title = '复活落寞小站之路(一)恢复 Git 工作流'
+title = '复活落寞小站之路：恢复 Git 工作流'
 author = "Yijin Wang"
 tags = ['Git', 'SSH']
 categories = ['学习录']
