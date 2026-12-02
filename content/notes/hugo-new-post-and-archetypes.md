@@ -1,6 +1,6 @@
 +++
 date = '2026-12-01T20:42:09+08:00'
-draft = true
+draft = false
 title = 'Hugo：新建文章与设置默认作者、Slug'
 author = 'Yijin Wang'
 slug = 'hugo-new-post-and-archetypes'
