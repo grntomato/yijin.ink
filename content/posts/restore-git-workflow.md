@@ -99,7 +99,11 @@ Git bash 自动进入 vim ，关于 vim 退出时的用法：
 
 **新建一个 SSH 密钥对**：
 
-`ssh-keygen -t ed25519 -C "Yijin-Thinkpad-E14"`，生成 2 个文件，一个私钥文件 id_ed25519，一个公钥文件 id_ed25519.pub。
+```
+ssh-keygen -t ed25519 -C "Yijin-Thinkpad-E14"
+```
+
+，生成 2 个文件，一个私钥文件 id_ed25519，一个公钥文件 id_ed25519.pub。
 
 `keygen` 为 Key Generator (密钥生成器) 的缩写。
 
