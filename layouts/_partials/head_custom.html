@@ -5,6 +5,7 @@
 
 <link href="https://fonts.font.im/css?family=Amatic+SC" rel="stylesheet">
 <!-- 引入 Mermaid.js 库与初始化 -->
+ {{ if .HasShortcode "mermaid" }}
 <script type="module">
   // 1. 从 CDN 动态导入 Mermaid 库
   import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
@@ -17,4 +18,5 @@
     // 您可以根据需要在此添加其他全局配置
   });
 </script>
+{{ end }}
 <script src="https://kit.fontawesome.com/41b3f758d8.js" crossorigin="anonymous"></script>
