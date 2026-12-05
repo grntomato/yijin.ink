@@ -1,0 +1,8 @@
+{{ partial "header.html" . }}
+
+<main class="links-page">
+  <h1>{{ .Title | markdownify }}</h1>
+  {{ .Content }}
+</main>
+
+{{ partial "footer.html" . }}
