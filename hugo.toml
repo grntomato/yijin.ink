@@ -10,7 +10,7 @@ post = '/post/:year/:month/:day/:slug/'
 [params]
 despcription = ""
 author = "Yijin Wang"
-footer = "&copy; [Yijin Wang](https://yijin.ink) {Year} | [Github](https://github.com/GrnTomato) | [笔记](/notes/) | 友链 | Happy New Year"
+footer = "&copy; [Yijin Wang](https://yijin.ink) {Year} | [Github](https://github.com/GrnTomato) | [笔记](/notes/) | [RSS](/index.xml) | Happy New Year"
 
 [menu]
 
@@ -40,8 +40,8 @@ url = "timeline/"
 weight = 6
 
 [[menu.main]]
-name = "RSS"
-url = "index.xml"
+name = "友链"
+url = "links/"
 weight = 5
 
 [markup]
