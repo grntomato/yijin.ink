@@ -1,6 +1,6 @@
 +++
 date = '2026-12-07T12:11:06+08:00'
-draft = true
+draft = false
 title = 'at a Time：每次、一次'
 author = 'Yijin Wang'
 slug = 'at-a-time'
