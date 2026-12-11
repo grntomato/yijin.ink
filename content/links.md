@@ -10,7 +10,7 @@ layout = 'links'
 
 以下链接正从浏览器收藏夹里慢慢搬过来。有些是常读的博客，有些是偶然遇见的，还未曾打过招呼，先在这里记下。
 
-- [谢益辉](yihui.org)
+- [谢益辉](https://yihui.org/)
 - [taxodium](https://taxodium.ink/)
 - [闫誉腾](https://blog.yanyuteng.cn/)
 - [黄湘云](https://xiangyun.rbind.io/)
@@ -18,3 +18,4 @@ layout = 'links'
 - [小氯](https://chlo.is/)
 - [谭显英](https://shrektan.com/zh/)
 - [伏枥](https://leehenry.top/)
+- [椒盐豆豉](https://blog.douchi.space/)
