@@ -8,11 +8,11 @@ categories = ['学习录']
 slug = 'restore-git-workflow'
 +++
 
+>[!NOTE] 此文记录我的 Git 工作流恢复过程，先问询了 ChatGPT，又阅览了 Git、Github 的 docs 来确认及加深印象。对于无法理解或描述不清的内容进行标识，或以「引用」的方式将说明贴入，便于参考。其余为个人复述、总结，达到加深记忆的作用。
+
 ## 前言
 
 由于近期都在用另一个电脑，导致更文就必须重新拉回我的小站代码到本地..... 清除这些障碍，让自己重新记录吧 (ᗒᗣᗕ)՞ ⚔
-
-> 此文记录我的 Git 工作流恢复过程，首先问询了 ChatGPT，同时阅览了 Git、Github 的 docs 来确认及加深印象。遇到无法理解的部分，我会标识，以及认为自己还需理解、描述不清的地方会以” 引用 “的方式将 ChatGPT 的说明贴入，方便日后理解。其余均个人复述、总结，加深记忆。
 
 ## 一、重新认识我的小站
 
@@ -22,7 +22,7 @@ slug = 'restore-git-workflow'
 
 AI 和我确认 `user.name`  `user.email` 确实是 Git 的配置，那这条路没错咯 (❁´◡\`❁)
 
-建这个小站的时候，我还不会梯子，我一直用的微软的 steam++ 来浏览 Github，但它无法正常通过 HTTPS (443 端口) 和 SSH (22 端口) 连接 GitHub，因此我选择先将本地代码 push 到 Gitee 仓库，再通过 Gitee 的自动镜像服务同步到我的 Github 仓库中，最后由 Cloudflare 从 Github 仓库中拉取代码并构建网站。
+建这个小站的时候，我还不会梯子，我一直用的微软的 steam++ 来浏览 Github，但它无法正常通过 HTTPS (443 端口) 和 SSH (22 端口) 连接 GitHub，因此我选择先将本地代码 push 到 Gitee 仓库，再通过 Gitee 的自动镜像服务同步到我的 Github 仓库中，最后由 Cloudflare 从 Github 仓S库中拉取代码并构建网站。
 
 ### 1.2 这次需要恢复什么
 

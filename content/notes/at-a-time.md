@@ -11,7 +11,7 @@ categories = ['学习录']
 ### 原句
 
 - So far we've learned to set the padding for each side of an element one at a time.<br>
-  **翻译**： 到目前为止，我们已经学会了如何逐个设置元素每一侧的内边距。<br>
+  到目前为止，我们已经学会了如何逐个设置元素每一侧的内边距。<br>
   这里的 one 不是数字「一」的意思，而是用来强调 **分别、逐个地**。
 
 ### 常见用法
@@ -26,7 +26,7 @@ categories = ['学习录']
   来源：[Cambridge Dictionary – at a time](https://dictionary.cambridge.org/dictionary/english/at-a-time)
 
 - Add the eggs one at a time until well combined. —— Times, Sunday Times(2016)<br>
-  一次加一个鸡蛋，直到充分混合。
+  一次加一个鸡蛋，直到充分混合。S
 
 ### 其他例句
 

@@ -45,3 +45,4 @@ slug = '{{ .File.ContentBaseName}}'
 [hugo new content](https://gohugo.io/commands/hugo_new_content/)
 
 [原型・内容管理・Hugo 中文文档](https://hugozh.cn/content-management/archetypes/)
+1
