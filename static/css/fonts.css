@@ -21,22 +21,37 @@
     src:url('/fonts/welcome_message.woff2') format('woff2')
 }
 body{
-    font-family:Palatino,Palatino Linotype, Book Antiqua, Candara, Calibri, Arial, 'Source Han Serif SC Light', "Songti SC", SimSun, serif;
+    font-family:Palatino,Palatino Linotype, Book Antiqua, Candara, Calibri, Arial, "Source Han Serif SC Light", "Songti SC", SimSun, serif;
     word-spacing: 0.1em;
 }
 
 b, strong {
-    font-family:Palatino, Palatino Linotype, Book Antiqua, Candara, Calibri, Arial, 'Source Han Serif SC SemiBold', "Songti SC", SimSun, serif;
+    font-family:Palatino, Palatino Linotype, Book Antiqua, Candara, Calibri, Arial, "Source Han Serif SC SemiBold", "Songti SC", SimSun, serif;
 }
 
 .title {
-    font-family:Palatino, Palatino Linotype, Book Antiqua, Candara, Calibri, Arial, 'Source Han Serif SC', "Songti SC", SimSun, serif;
+    font-family:Palatino, Palatino Linotype, Book Antiqua, Candara, Calibri, Arial, "Source Han Serif SC", "Songti SC", SimSun, serif;
 }
 
 h1,h2 {
-     font-family:Palatino, Palatino Linotype, Book Antiqua, Candara, Calibri, Arial, 'Source Han Serif SC', "Songti SC", SimSun, serif;
+     font-family:Palatino, Palatino Linotype, Book Antiqua, Candara, Calibri, Arial, "Source Han Serif SC", "Songti SC", SimSun, serif;
 }
 
 h3 {
-     font-family: Palatino, Palatino Linotype, Book Antiqua, Candara, Calibri, Arial, 'Source Han Serif SC SemiBold', "Songti SC", SimSun, serif;
+     font-family: Palatino, Palatino Linotype, Book Antiqua, Candara, Calibri, Arial, "Source Han Serif SC SemiBold", "Songti SC", SimSun, serif;
+}
+
+.callout, blockquote, table {
+    font-family: Palatino, Palatino Linotype , Book Antiqua,"AR PL UKai CN", "KaiTi", "STKaiti", serif;
+}
+
+code {
+    font-family: Consolas, Courier, 'Lucida Console', 'Courier New', 'Kai TC', monospace,Monaco, monospace,'KaiTi', 'STKaiti', serif;
+    font-size: 85%;
+    color:#111;
+}
+
+pre code {
+    font-family: Consolas, Courier, 'Lucida Console', 'Courier New',
+    Monaco, "AR PL UKai CN", "Kai TC", "KaiTi", "STKaiti", serif, monospace;
 }
