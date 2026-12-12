@@ -1,0 +1,5 @@
+{{ $label := cond (eq .AlertType "note") "说明" (title .AlertType) }}
+<aside class="callout callout-{{ .AlertType }}">
+  <p class="callout-title">{{ or .AlertTitle $label }}</p>
+  {{ .Text }}
+</aside>
