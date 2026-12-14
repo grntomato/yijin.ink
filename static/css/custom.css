@@ -208,12 +208,6 @@ h3{
 
 /* 代码样式 */
 code {
-    font-family: Consolas, Courier, 'Lucida Console', 'Courier New', 'Kai TC', monospace,Monaco, monospace,'KaiTi', 'STKaiti', serif;
-    font-size: 85%;
-    color:#111;
-}
-
-code {
   background: #eee ;
   border-radius: 50px; 
   padding: 0.2em 0.4em;
@@ -392,4 +386,28 @@ ruby rt i {
 
 html {
     scrollbar-gutter: stable;
+}
+
+/* 絮语 */
+.moments-page #moments-list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.moments-page #moments-list > article {
+  padding: 0.75rem 1rem;
+  background: #f5f5f9;
+  border-radius: 6px;
+}
+
+.moments-page #moments-list > article > time {
+  display: block;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: #656b80;
+}
+
+.moments-page #moments-list > article > p {
+  margin: 0.25rem 0 0;
+  overflow-wrap: anywhere;
 }
