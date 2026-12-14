@@ -2,7 +2,41 @@
 
 <main class="moments-page">
   <h1>{{ .Title | markdownify }}</h1>
-  {{ .Content }}
+  <div id="moments-list">正在读取絮语……</div>
 </main>
+
+<script type="module">
+  const list = document.querySelector("#moments-list");
+
+  try {
+    const response = await fetch("/api/moments");
+    if (!response.ok) throw new Error("读取失败");
+
+    const { moments } = await response.json();
+    list.textContent = moments.length ? "" : "还没有公开的絮语。";
+
+    for (const moment of moments) {
+      const article = document.createElement("article");
+      const date = new Date(moment.created_at * 1000);
+
+      const time = document.createElement("time");
+      time.dateTime = date.toISOString();
+      time.textContent = date.toLocaleString("zh-CN", {
+        dateStyle: "medium",
+        timeStyle: "short",
+        timeZone: "Asia/Shanghai",
+      });
+
+      const body = document.createElement("p");
+      body.textContent = moment.body;
+      body.style.whiteSpace = "pre-wrap";
+
+      article.append(time, body);
+      list.append(article);
+    }
+  } catch {
+    list.textContent = "絮语暂时读取失败，请稍后刷新。";
+  }
+</script>
 
 {{ partial "footer.html" . }}
