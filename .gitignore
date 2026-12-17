@@ -17,3 +17,5 @@ resources/_gen/
 .idea/
 *.swp
 *.swo
+
+node_modules/

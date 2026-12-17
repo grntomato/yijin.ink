@@ -2,7 +2,75 @@
 
 <main class="moments-write-page">
   <h1>{{ .Title | markdownify }}</h1>
-  {{ .Content }}
+  <label for="moment-body">絮语内容</label>
+  <textarea 
+    id="moment-body"
+    name="body"
+    rows="6"
+    placeholder="慢慢写下，不必求全"
+    style="display: block; width: 100%; box-sizing: border-box;"
+></textarea>
+<p style="text-align: end;">
+<button id="save-draft" type="button">存为草稿</button>
+<button id="publish-moment" type="button">发表</button>
+</p>
+<p id="save-status" role="status"></p>
+<script type="module">
+  const bodyInput = document.getElementById("moment-body");
+  const draftButton = document.getElementById("save-draft");
+  const publishButton = document.getElementById("publish-moment");
+  const status = document.getElementById("save-status");
+
+  async function saveMoment(isPublic) {
+    const body = bodyInput.value.trim();
+
+    if (!body) {
+      status.textContent = "先写点什么吧。";
+      bodyInput.focus();
+      return;
+    }
+
+    draftButton.disabled = true;
+    publishButton.disabled = true;
+    bodyInput.readOnly = true;
+    status.textContent = "正在保存……";
+
+    try {
+      const response = await fetch("/moments/write/save", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ body: body, is_public: isPublic }),
+      });
+
+      if (response.redirected || [401, 403].includes(response.status)) {
+        status.textContent = "请先复制正文，再刷新页面重新登录。";
+        return;
+      }
+
+      if (response.status !== 201) {
+        status.textContent = "未收到保存确认，正文已保留在输入框里。";
+        return;
+      }
+
+      const result = await response.json();
+      if (result.saved === true) {
+        bodyInput.value = "";
+        status.textContent = isPublic ? "絮语已发布。" : "草稿已保存。";
+      } else {
+        status.textContent = "未收到保存确认，正文已保留在输入框里。";
+      }
+    } catch {
+      status.textContent = "未收到保存确认。请先保留正文，核对后再重试。";
+    } finally {
+      draftButton.disabled = false;
+      publishButton.disabled = false;
+      bodyInput.readOnly = false;
+    }
+  }
+
+  draftButton.addEventListener("click", () => saveMoment(false));
+  publishButton.addEventListener("click", () => saveMoment(true));
+</script>
 </main>
 
 {{ partial "footer.html" . }}
