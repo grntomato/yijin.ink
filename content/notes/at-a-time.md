@@ -26,7 +26,7 @@ categories = ['学习录']
   来源：[Cambridge Dictionary – at a time](https://dictionary.cambridge.org/dictionary/english/at-a-time)
 
 - Add the eggs one at a time until well combined. —— Times, Sunday Times(2016)<br>
-  一次加一个鸡蛋，直到充分混合。S
+  一次加一个鸡蛋，直到充分混合。
 
 ### 其他例句
 
