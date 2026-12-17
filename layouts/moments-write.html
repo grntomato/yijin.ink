@@ -1,0 +1,8 @@
+{{ partial "header.html" . }}
+
+<main class="moments-write-page">
+  <h1>{{ .Title | markdownify }}</h1>
+  {{ .Content }}
+</main>
+
+{{ partial "footer.html" . }}
